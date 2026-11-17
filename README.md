@@ -2,7 +2,7 @@
 
 | **Name:YASHVANTH B** |  | **Reg. No.:26012368** |  |
 |---|---|---|---|
-| **Date:17/11/2026** | | **Batch / Section:** | |
+| **Date:17/11/2026** | | **Batch / Section:BE-CSE** | |
 
 ---
 
